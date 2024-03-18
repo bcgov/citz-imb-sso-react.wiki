@@ -75,3 +75,4 @@ By adopting our custom npm packages for SSO integration, we're leveraging the un
 <!-- Reference links -->
 
 [CSS]: https://bcgov.github.io/sso-requests
+[example apps]: https://github.com/bcgov/keycloak-example-apps
