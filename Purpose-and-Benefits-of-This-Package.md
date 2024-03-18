@@ -9,7 +9,8 @@ We created these packages to integrate with the Common Hosted Single Sign-On ([C
 > [!IMPORTANT] 
 > These packages do not replicate the functionality of the [CSS] service or the provided [example apps].  
 > They integrate the service into our own applications to meet our unique needs.  
-> The CITZ IMB Common Code team created and maintains these packages.  
+> The [CITZ IMB Common Code] team created and maintains these packages.  
+> For support with these packages please contact our [CITZ IMB Common Code] team.
 
 ---
 
@@ -79,3 +80,4 @@ By adopting our custom npm packages for SSO integration, we're leveraging the un
 
 [CSS]: https://bcgov.github.io/sso-requests
 [example apps]: https://github.com/bcgov/keycloak-example-apps
+[CITZ IMB Common Code]: mailto:citz.codemvp@gov.bc.ca?subject=SSO%20Packages%20Support
