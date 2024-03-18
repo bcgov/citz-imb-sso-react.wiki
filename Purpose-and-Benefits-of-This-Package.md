@@ -7,7 +7,7 @@ We created these packages to integrate with the Common Hosted Single Sign-On ([C
 <br />
 
 > [!IMPORTANT] 
-> These packages do not replicate the functionality of the [CSS] service.  
+> These packages do not replicate the functionality of the [CSS] service or the provided [example apps].  
 > They integrate the service into our own applications to meet our unique needs.  
 > The CITZ IMB Common Code team created and maintains these packages.  
 
