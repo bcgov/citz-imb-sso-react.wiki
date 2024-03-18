@@ -20,7 +20,7 @@ We created these packages to integrate with the Common Hosted Single Sign-On ([C
 In our continuous effort to enhance the security, efficiency, and maintainability of our React/Express applications, we've developed custom npm packages tailored for Common Hosted Single Sign-On ([CSS]) integration. 
 
 > [!NOTE]
-> While we recognize the utility of the [example apps] provided by [CSS], our packages are intentionally designed to cater specifically to the unique requirements of our products. We place a particular emphasis on addressing the needs of CITZ IMB products initially. This tailored approach ensures that our solutions offer distinct advantages, setting them apart from the conventional use of the provided [example apps].
+> While we recognize the utility of the [example apps] provided by [CSS], our packages are intentionally designed to cater specifically to the unique requirements of our products. We place a particular emphasis on addressing the needs of CITZ IMB products initially. This tailored approach ensures that our solutions offer distinct advantages.
 
 <br />
 
