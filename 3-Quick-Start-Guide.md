@@ -1,0 +1,78 @@
+# `Quick Start Guide`
+
+### `1. Add SSO Provider` 
+
+Add import for `SSOProvider` and surround your react application code with it.
+
+#### `Example:`
+
+```JavaScript
+import { SSOProvider } from "@bcgov/citz-imb-sso-react";
+import App from "./App";
+import React from "react";
+import { createRoot } from "react-dom/client";
+
+const root = createRoot(document.getElementById("root") as HTMLElement);
+root.render(
+  <React.StrictMode>
+    <SSOProvider idpHint="idir">
+        <App />
+    </SSOProvider>
+  </React.StrictMode>
+);
+```
+
+> [!NOTE]
+> SSOProvider has optional props `backendURL`, `idpHint`, and `onRefreshExpiry`.  
+> `backendURL` is only needed if you are not using a proxy pass to the backend with `/api`.  
+> `idpHint` stands for identity provider hint, and it directs the user to a login page specifically for an identity provider.  
+> `onRefreshExpiry` is a custom function that runs when the user's refresh token expires.
+
+---
+
+<br />
+
+### `2. Add Login and Logout` 
+
+Add import for `useSSO` then add the following to the top of your React functional component:
+
+```JavaScript
+const {
+    isAuthenticated,
+    login,
+    logout,
+  } = useSSO();
+```
+
+Conditionally render a Login or Logout button:
+
+```JavaScript
+{isAuthenticated ? (
+  <button onClick={() => logout()}>
+    LOGOUT
+  </button>
+) : (
+  <button onClick={() => login({ idpHint: "idir" })}>
+    LOGIN WITH IDIR
+  </button>
+)}
+```
+
+---
+
+<br />
+
+### `3. Proxy pass`
+
+> [!IMPORTANT]
+> This package is set up to use a proxy pass to the backend by default using `/api`.  
+> This means that all traffic to `<frontend url>/api` will be directed to `<backend_url>`.  
+> If your application is not using a proxy pass, or is using a different proxy follow the steps below.
+
+**TBD**
+
+<br />
+
+[Return Home](https://github.com/bcgov/citz-imb-sso-react/wiki)  
+[Previous Page - Installing the Package](https://github.com/bcgov/citz-imb-sso-react/wiki/2-Installing-the-Package)  
+[Next Page - Calling a Protected Route](https://github.com/bcgov/citz-imb-sso-react/wiki/4-Calling-a-Protected-Route)
