@@ -44,5 +44,5 @@ const testData = await callTest();
 <br />
 
 [Return Home](https://github.com/bcgov/citz-imb-sso-react/wiki)  
-[Previous Page - Quick Start Guide](https://github.com/bcgov/citz-imb-sso-react/wiki/3-Quick-Start-Guide)  
-[Next Page - Getting User Information](https://github.com/bcgov/citz-imb-sso-react/wiki/5-Getting-User-Information)
+[Previous Page - Quick Start Guide](https://github.com/bcgov/citz-imb-sso-react/wiki/03-Quick-Start-Guide)  
+[Next Page - Getting User Information](https://github.com/bcgov/citz-imb-sso-react/wiki/05-Getting-User-Information)
