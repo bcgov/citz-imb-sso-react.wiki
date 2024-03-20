@@ -69,12 +69,12 @@ Conditionally render a Login or Logout button:
 > This means that all traffic to `<frontend url>/api` will be directed to `<backend_url>`.  
 > If your application is not using a proxy pass, or is using a different proxy follow the steps below.
 
-To set up a proxy using `vite` and `nginx` see [Setting Up a Proxy Pass](https://github.com/bcgov/citz-imb-sso-react/wiki/6-Setting-Up-a-Proxy-Pass).
+To set up a proxy using `vite` and `nginx` see [Setting Up a Proxy Pass](https://github.com/bcgov/citz-imb-sso-react/wiki/06-Setting-Up-a-Proxy-Pass).
 
-To set up the package to work without a proxy pass or to work with a proxy pass different from `/api` see [Not Using a Proxy Pass](https://github.com/bcgov/citz-imb-sso-react/wiki/7-Not-Using-a-Proxy-Pass).
+To set up the package to work without a proxy pass or to work with a proxy pass different from `/api` see [Not Using a Proxy Pass](https://github.com/bcgov/citz-imb-sso-react/wiki/07-Not-Using-a-Proxy-Pass).
 
 <br />
 
 [Return Home](https://github.com/bcgov/citz-imb-sso-react/wiki)  
-[Previous Page - Installing the Package](https://github.com/bcgov/citz-imb-sso-react/wiki/2-Installing-the-Package)  
-[Next Page - Calling a Protected Route](https://github.com/bcgov/citz-imb-sso-react/wiki/4-Calling-a-Protected-Route)
+[Previous Page - Installing the Package](https://github.com/bcgov/citz-imb-sso-react/wiki/02-Installing-the-Package)  
+[Next Page - Calling a Protected Route](https://github.com/bcgov/citz-imb-sso-react/wiki/04-Calling-a-Protected-Route)
