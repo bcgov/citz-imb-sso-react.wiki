@@ -21,4 +21,4 @@ login({ backendURL: "http://localhost:3000", idpHint: "idir" });
 
 [Return Home](https://github.com/bcgov/citz-imb-sso-react/wiki)  
 [Previous Page - Setting Up a Proxy Pass](https://github.com/bcgov/citz-imb-sso-react/wiki/6-Setting-Up-a-Proxy-Pass)  
-[Next Page - Module Exports](https://github.com/bcgov/citz-imb-sso-react/wiki/8-Module-Exports)
+[Next Page - Custom Refresh Expiry Function](https://github.com/bcgov/citz-imb-sso-react/wiki/8-Custom-Session-Expiry-Function)
