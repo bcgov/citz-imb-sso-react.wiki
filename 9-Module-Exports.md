@@ -30,5 +30,5 @@ import {
 <br />
 
 [Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)  
-[Previous Page - Not Using a Proxy Pass](https://github.com/bcgov/citz-imb-sso-express/wiki/7-Not-Using-a-Proxy-Pass)  
-[Next Page - TypeScript Types](https://github.com/bcgov/citz-imb-sso-express/wiki/9-TypeScript-Types)
+[Previous Page - Custom Session Expiry Function](https://github.com/bcgov/citz-imb-sso-express/wiki/8-Custom-Session-Expiry-Function)  
+[Next Page - TypeScript Types](https://github.com/bcgov/citz-imb-sso-express/wiki/10-TypeScript-Types)
