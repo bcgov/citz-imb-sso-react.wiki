@@ -16,8 +16,8 @@ You can visit the page on [NPM] to see other versions of the package. Latest ver
 <br />
 
 [Return Home](https://github.com/bcgov/citz-imb-sso-react/wiki)  
-[Previous Page - Introduction](https://github.com/bcgov/citz-imb-sso-react/wiki/1-Introduction)  
-[Next Page - Quick Start Guide](https://github.com/bcgov/citz-imb-sso-react/wiki/3-Quick-Start-Guide)
+[Previous Page - Introduction](https://github.com/bcgov/citz-imb-sso-react/wiki/01-Introduction)  
+[Next Page - Quick Start Guide](https://github.com/bcgov/citz-imb-sso-react/wiki/03-Quick-Start-Guide)
 
 <!-- Link References -->
 [NPM]: https://www.npmjs.com/package/@bcgov/citz-imb-sso-react
