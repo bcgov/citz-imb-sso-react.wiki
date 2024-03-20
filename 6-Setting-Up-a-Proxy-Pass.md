@@ -3,7 +3,6 @@
 > [!IMPORTANT]
 > This package is set up to use a proxy pass to the backend by default using `/api`.  
 > This means that all traffic to `<frontend url>/api` will be directed to `<backend_url>`.  
-> If your application is not using a proxy pass, or is using a different proxy follow the steps below.
 
 The following steps will help you set up a proxy pass using `vite` as your development server and `nginx` as your production server.
 
