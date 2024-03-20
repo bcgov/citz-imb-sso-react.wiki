@@ -1,0 +1,36 @@
+# `Custom Refresh Expiry Function`
+
+> [!NOTE]
+> By default, when a refresh token expires, the user will be prompted to re-log or continue their session by the `RefreshExpiryDialog`.  
+> This can be swapped out for a custom solution by adding a `onRefreshExpiry` prop to `SSOProvider`.
+
+#### `Example:`
+
+```JavaScript
+import { SSOProvider } from "@bcgov/citz-imb-sso-react";
+import App from "./App";
+import React from "react";
+import { createRoot } from "react-dom/client";
+
+const customTokenExpiry = () => {
+  // Do something such as prompt user to login again.
+};
+
+const root = createRoot(document.getElementById("root") as HTMLElement);
+root.render(
+  <React.StrictMode>
+    <SSOProvider onRefreshExpiry={() => customTokenExpiry()}>
+        <App />
+    </SSOProvider>
+  </React.StrictMode>
+);
+```
+
+If you are building your own dialog, you can reference how the default dialog is made from the files below:
+[] 
+
+<br />
+
+[Return Home](https://github.com/bcgov/citz-imb-sso-react/wiki)  
+[Previous Page - Not Using a Proxy Pass](https://github.com/bcgov/citz-imb-sso-react/wiki/07-Not-Using-a-Proxy-Pass)  
+[Next Page - Module Exports](https://github.com/bcgov/citz-imb-sso-react/wiki/09-Module-Exports)
