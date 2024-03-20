@@ -30,5 +30,5 @@ import {
 <br />
 
 [Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)  
-[Previous Page - Custom Session Expiry Function](https://github.com/bcgov/citz-imb-sso-express/wiki/8-Custom-Session-Expiry-Function)  
+[Previous Page - Custom Session Expiry Function](https://github.com/bcgov/citz-imb-sso-express/wiki/08-Custom-Session-Expiry-Function)  
 [Next Page - TypeScript Types](https://github.com/bcgov/citz-imb-sso-express/wiki/10-TypeScript-Types)
