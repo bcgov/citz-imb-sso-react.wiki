@@ -26,8 +26,9 @@ root.render(
 );
 ```
 
-If you are building your own dialog, you can reference how the default dialog is made from the files below:
-[] 
+If you are building your own dialog, you can reference how the default dialog is made from the files below:  
+[Provider](https://github.com/bcgov/citz-imb-sso-react/blob/main/src/components/Provider.tsx)  
+[RefreshExpiryDialog](https://github.com/bcgov/citz-imb-sso-react/blob/main/src/components/RefreshExpiryDialog)  
 
 <br />
 
