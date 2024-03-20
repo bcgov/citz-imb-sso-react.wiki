@@ -65,5 +65,5 @@ const { user } = useSSO();
 <br />
 
 [Return Home](https://github.com/bcgov/citz-imb-sso-react/wiki)  
-[Previous Page - Calling a Protected Route](https://github.com/bcgov/citz-imb-sso-react/wiki/4-Calling-a-Protected-Route)  
-[Next Page - Setting Up a Proxy Pass](https://github.com/bcgov/citz-imb-sso-react/wiki/6-Setting-Up-a-Proxy-Pass)
+[Previous Page - Calling a Protected Route](https://github.com/bcgov/citz-imb-sso-react/wiki/04-Calling-a-Protected-Route)  
+[Next Page - Setting Up a Proxy Pass](https://github.com/bcgov/citz-imb-sso-react/wiki/06-Setting-Up-a-Proxy-Pass)
