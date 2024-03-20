@@ -36,7 +36,7 @@ This npm package offers a seamless integration solution for React applications r
 <br />
 
 [Return Home](https://github.com/bcgov/citz-imb-sso-react/wiki)  
-[Next Page - Installing the Package](https://github.com/bcgov/citz-imb-sso-react/wiki/2-Installing-the-Package)
+[Next Page - Installing the Package](https://github.com/bcgov/citz-imb-sso-react/wiki/02-Installing-the-Package)
 
 <!-- Link References -->
 [CSS]: https://bcgov.github.io/sso-requests
