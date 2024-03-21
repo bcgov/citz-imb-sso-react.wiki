@@ -31,6 +31,7 @@ type SSOProviderProps = {
     idpHint?: IdentityProvider;
     children: ReactNode;
     onRefreshExpiry?: Function;
+    overrideShowRefreshExpiryDialog?: boolean;
 };
 
 type SSOWrapperProps = {
