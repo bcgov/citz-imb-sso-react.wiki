@@ -25,7 +25,7 @@ root.render(
 > [!NOTE]
 > SSOProvider has optional props `backendURL`, `idpHint`, and `onRefreshExpiry`.  
 > `backendURL` is only needed if you are not using a proxy pass to the backend with `/api`.  
-> `idpHint` stands for identity provider hint, and it directs the user to a login page specifically for an identity provider.  
+> `idpHint` is of type `IdentityProvider`, and it directs the user to a login page specifically for a certain identity provider.  
 > `onRefreshExpiry` is a custom function that runs when the user's refresh token expires.
 
 ---
