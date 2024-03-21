@@ -12,7 +12,7 @@ type AuthService = {
     user?: SSOUser;
     getAuthorizationHeaderValue: () => string;
     fetchProtectedRoute: (url: string, options?: RequestInit) => Promise<Response>;
-    hasRole: (roles: string[], options?: HasRoleOptions) => boolean;
+    hasRoles: (roles: string[], options?: HasRolesOptions) => boolean;
     refreshToken: (backendURL?: string) => Promise<void>;
     login: (options?: LoginProps) => void;
     logout: (backendURL?: string) => void;
@@ -55,7 +55,7 @@ type GithubIdentityProvider = 'githubbcgov' | 'githubpublic';
 type BceidIdentityProvider = 'bceidbasic' | 'bceidbusiness' | 'bceidboth';
 type IdentityProvider = IdirIdentityProvider | BceidIdentityProvider | GithubIdentityProvider;
 
-type HasRoleOptions = {
+type HasRolesOptions = {
     requireAllRoles?: boolean;
 };
 
