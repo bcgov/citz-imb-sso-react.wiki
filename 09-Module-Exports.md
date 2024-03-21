@@ -16,7 +16,7 @@ import {
   GithubIdentityProvider, // Used for more efficient login.
   BceidIdentityProvider, // Used for more efficient login.
   IdentityProvider, // Combined type for identity providers.
-  HasRoleOptions, // Optional options parameter for hasRole function of useSSO().
+  HasRolesOptions, // Optional options parameter for hasRoles function of useSSO().
   AuthService, // Type for useSSO().
   AuthState, // Type for state of useSSO().
   SSOUser, // Normalized user info for all identity providers.
