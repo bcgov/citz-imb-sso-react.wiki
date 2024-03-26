@@ -1,15 +1,15 @@
 # `Why We Created This Package`
 
-The [CITZ IMB Common Code] team identifies reusable code in the products we build, packages it up, and adds it to the npm registry. This makes us more efficient and improves the maintainability of our React/Express applications.  
+The [CITZ IMB Common Code] team enhances efficiency and maintainability of our React/Express applications by identifying reusable code within our products, packaging it, and adding it to the npm registry for our teams to utilize.
 
 We created these packages to integrate with the Common Hosted Single Sign-On ([CSS]) Service provided by the Office of the Chief Information Officer.
 
 <br />
 
 > [!IMPORTANT] 
-> These packages do not replicate the functionality of the [CSS] service or the provided [example apps].  
-> They integrate the service into our own applications to meet our unique needs.  
-> The [CITZ IMB Common Code] team created and maintains these packages.  
+> These packages complement, rather than replicate, the Common Hosted Single Sign-On ([CSS]) Service and its [example apps].  
+> They allow integration with the Common Hosted Single Sign-On ([CSS]) Service in our own applications to meet our unique needs.  
+> They are developed and maintained by the [CITZ IMB Common Code] team, separate from the Common Hosted Single Sign-On ([CSS]) team.  
 
 ---
 
@@ -17,7 +17,7 @@ We created these packages to integrate with the Common Hosted Single Sign-On ([C
 
 # `Benefits of Using Our Packages for SSO Integration`
 
-In our continuous effort to enhance the security, efficiency, and maintainability of our React/Express applications, we've developed custom npm packages tailored for Common Hosted Single Sign-On ([CSS]) integration. 
+To boost security, efficiency, and maintainability in our React/Express applications, we've created custom npm packages for seamless integration with the Common Hosted Single Sign-On ([CSS]) Service, leveraging its user management capabilities.
 
 > [!NOTE]
 > Our packages are intentionally designed to cater specifically to the unique requirements of our products in CITZ. We place a particular emphasis on addressing the needs of CITZ IMB products initially.
