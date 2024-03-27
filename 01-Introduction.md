@@ -34,8 +34,8 @@ This npm package offers an integration solution for React applications requiring
 [GitHub Repository] - See how we developed the package.  
 [NPM Package] - Install the package.  
 
-[![GitHub release](https://img.shields.io/github/release/bcgov/citz-imb-kc-css-api)](https://GitHub.com/bcgov/citz-imb-sso-react/releases/)  
-[![Npm package total downloads](https://badgen.net/npm/dt/@bcgov/citz-imb-kc-react)](https://www.npmjs.com/package/@bcgov/citz-imb-sso-react)  
+[![GitHub release](https://img.shields.io/github/release/bcgov/citz-imb-sso-react)](https://GitHub.com/bcgov/citz-imb-sso-react/releases/)  
+[![Npm package total downloads](https://badgen.net/npm/dt/@bcgov/citz-imb-sso-react)](https://www.npmjs.com/package/@bcgov/citz-imb-sso-react)  
 [![GitHub stars](https://img.shields.io/github/stars/bcgov/citz-imb-sso-react.svg?style=social&label=Star&maxAge=2592000)](https://GitHub.com/bcgov/citz-imb-sso-react/stargazers/)  
 
 <br />
