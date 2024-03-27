@@ -8,5 +8,9 @@ If you're looking for the `SSO_CLIENT_ID`, `SSO_CLIENT_SECRET`, or `SSO_AUTH_SER
 
 - The `Usecase` must be set to `Browser Login and Service Account`.
 
+<br />
+
+[Return Home](https://github.com/bcgov/citz-imb-sso-react/wiki)
+
 <!-- Link References -->
 [CSS]: https://bcgov.github.io/sso-requests
