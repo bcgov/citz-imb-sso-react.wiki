@@ -20,6 +20,7 @@
 - [Module Exports](https://github.com/bcgov/citz-imb-sso-react/wiki/09-Module-Exports)
 - [TypeScript Types](https://github.com/bcgov/citz-imb-sso-react/wiki/10-TypeScript-Types)
 - [Authentication Flow](https://github.com/bcgov/citz-imb-sso-react/wiki/11-Authentication-Flow)
+- [SSO Integration Settings]()
 
 <!-- Link References -->
 [CITZ IMB Common Code]: mailto:citz.codemvp@gov.bc.ca?subject=SSO%20Packages%20Support
