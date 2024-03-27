@@ -10,7 +10,7 @@
 ## `Table of Contents`
 
 - [Introduction](https://github.com/bcgov/citz-imb-sso-react/wiki/01-Introduction)
-- [Installing the Package](https://github.com/bcgov/citz-imb-sso-react/wiki/02-Intalling-the-Package)
+- [Installing the Package](https://github.com/bcgov/citz-imb-sso-react/wiki/02-Installing-the-Package)
 - [Quick Start Guide](https://github.com/bcgov/citz-imb-sso-react/wiki/03-Quick-Start-Guide)
 - [Calling a Protected Route](https://github.com/bcgov/citz-imb-sso-react/wiki/04-Calling-a-Protected-Route)
 - [Getting User Information](https://github.com/bcgov/citz-imb-sso-react/wiki/05-Getting-User-Information)
