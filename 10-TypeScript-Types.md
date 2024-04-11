@@ -43,6 +43,7 @@ type SSOWrapperProps = {
 type LoginProps = {
     backendURL?: string;
     idpHint?: IdentityProvider;
+    postLoginRedirectURL?: string;
 };
 
 type RefreshExpiryDialogProps = {
