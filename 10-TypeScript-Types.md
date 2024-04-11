@@ -32,6 +32,7 @@ type SSOProviderProps = {
     children: ReactNode;
     onRefreshExpiry?: Function;
     overrideShowRefreshExpiryDialog?: boolean;
+    postLoginRedirectURL?: string;
 };
 
 type SSOWrapperProps = {
